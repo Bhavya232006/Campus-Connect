@@ -1,0 +1,21 @@
+# IDEA, VSCode
+.idea
+.vscode
+
+# Java / Maven
+/target/
+**/target/
+hs_err_pid*.log
+backend/backend/tmp/
+
+# Node / frontend
+node_modules/
+**/node_modules/
+dist/
+
+# Misc
+*.log
+shutdown-trace.txt
+**/.env
+backend/backend/uploads/
+tmp/
